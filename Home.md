@@ -2,4 +2,4 @@ The IDRC WCAG Reporter lets you create WCAG Audit Reports from Markdown files. I
 by Hidde de Vries.
 
 1. [[Working locally]]
-2. [[Working remotely]] (Cloudflare Pages + Sveltia CMS)
+2. [[Working remotely]]
